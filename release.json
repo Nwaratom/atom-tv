@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "published": true,
+  "versionName": "1.0",
+  "versionCode": 1,
+  "applicationId": "com.atomtv.app",
+  "minSdkVersion": 26,
+  "apkUrl": "https://github.com/Nwaratom/atom-tv/releases/download/v1.0/ATOM-TV-V1.0.apk",
+  "sizeBytes": 11599339,
+  "sha256": "ee028599fe8766654fa029a665b2e56782fc58e443b629891dfc51b5df949020",
+  "certificateSha256": "ed48eeebf14d122a414dd2a6367664a9c21fdc637b4b61f0d155de48d88849e9",
+  "notes": "Première version signée : TV, films, séries, favoris, guide TV, recherche globale, pop-up vidéo et sauvegarde chiffrée."
+}

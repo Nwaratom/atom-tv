@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Téléchargez ATOM TV, votre lecteur IPTV Android. TV en direct, films, séries et favoris dans une interface noir et or.">
+  <meta name="theme-color" content="#111110">
+  <title>ATOM TV — Votre TV, simplement.</title>
+  <link rel="icon" href="logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#accueil" aria-label="ATOM TV, accueil"><img src="logo.png" alt="" width="50" height="50"><span>ATOM<span class="brand-tv"> TV</span></span></a>
+      <nav aria-label="Navigation">
+        <a href="#fonctionnalites">Fonctionnalités</a>
+        <a href="#installation">Installation</a>
+        <a class="nav-download" href="#telechargement">Télécharger</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero wrap" id="accueil">
+      <div class="hero-content">
+        <p class="eyebrow"><span class="dot"></span> Lecteur IPTV pour Android</p>
+        <h1>Votre TV.<br><em>Votre univers.</em></h1>
+        <p class="intro">Retrouvez vos chaînes, vos films et vos séries dans une seule application, avec une interface raffinée noir et or.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#telechargement">Télécharger ATOM TV</a>
+          <a class="button ghost" href="#fonctionnalites">Découvrir</a>
+        </div>
+        <p class="hero-note">Application gratuite · Abonnement IPTV personnel requis</p>
+      </div>
+      <div class="showcase" aria-label="Présentation illustrée de l'interface d'ATOM TV">
+        <div class="orb"></div>
+        <div class="screen">
+          <div class="screen-top"><span><img src="logo.png" alt=""> ATOM TV</span><span class="screen-state">Votre espace</span></div>
+          <div class="screen-body">
+            <div class="screen-welcome">Bienvenue</div>
+            <div class="screen-grid">
+              <div><span class="screen-icon">▣</span><strong>TV en direct</strong><small>Vos chaînes préférées</small></div>
+              <div><span class="screen-icon">▶</span><strong>Films</strong><small>Votre cinéma</small></div>
+              <div><span class="screen-icon">▤</span><strong>Séries</strong><small>Vos épisodes</small></div>
+              <div><span class="screen-icon">▦</span><strong>Guide TV</strong><small>Vos programmes</small></div>
+            </div>
+            <div class="screen-bottom">Rechercher <span>Paramètres</span></div>
+          </div>
+        </div>
+        <div class="phone">
+          <div class="phone-top"><span>ATOM TV</span><span>⋯</span></div>
+          <img src="logo.png" alt="" />
+          <div>Un IPTV simple<br>et raffiné pour tous.</div>
+          <div class="phone-bar"></div><div class="phone-button">TV · Films · Séries</div>
+        </div>
+        <p class="showcase-caption">Aperçu illustratif de l'interface</p>
+      </div>
+    </section>
+    <section class="features section wrap" id="fonctionnalites">
+      <div class="section-head"><h2>L'essentiel, au même endroit.</h2><p>Une expérience conçue pour regarder vos contenus sans complication.</p></div>
+      <div class="feature-grid">
+        <article class="feature"><div class="feature-icon" aria-hidden="true">▣</div><h3>TV en direct</h3><p>Accédez à vos chaînes et aux horaires du guide TV, selon les informations de votre fournisseur.</p></article>
+        <article class="feature"><div class="feature-icon" aria-hidden="true">▶</div><h3>Films et séries</h3><p>Fiches détaillées, reprise de lecture, progression des épisodes et métadonnées TMDB lorsque configurées.</p></article>
+        <article class="feature"><div class="feature-icon" aria-hidden="true">☆</div><h3>À votre image</h3><p>Favoris, historiques, recherche globale et bouquets personnalisables.</p></article>
+        <article class="feature"><div class="feature-icon" aria-hidden="true">▧</div><h3>Vidéo en pop-up</h3><p>Continuez une lecture dans une petite fenêtre sur les appareils Android compatibles.</p></article>
+      </div>
+    </section>
+    <section class="download section wrap" id="telechargement">
+      <div class="download-card">
+        <div class="download-info">
+          <div class="app-icon"><img src="logo.png" alt="Logo ATOM TV"></div>
+          <div><h2>ATOM TV</h2><p class="version" id="release-version">Version 1.0</p><p id="release-status" role="status">Le téléchargement sera ouvert après la publication de l'APK signé.</p></div>
+        </div>
+        <div class="download-action"><a class="button primary disabled" id="apk-download" aria-disabled="true">APK en préparation</a><p class="download-meta" id="release-meta">Android 8 et versions ultérieures · APK</p></div>
+      </div>
+      <noscript><p>Activez JavaScript pour consulter le téléchargement disponible.</p></noscript>
+      <details class="verification" id="checksum-details" hidden><summary>Vérifier l'intégrité de l'APK</summary><p>Empreinte SHA-256 du fichier publié :</p><code id="checksum"></code></details>
+      <div class="share-card"><img src="qr.png" width="104" height="104" alt="QR code vers le site ATOM TV"><div><h3>Partager ATOM TV</h3><p>Scannez ce QR code depuis un autre appareil Android pour accéder à cette page.</p></div></div>
+    </section>
+    <section id="installation" class="section wrap">
+      <div class="section-head"><h2>Prêt à regarder ?</h2><p>Installez ATOM TV en quelques étapes.</p></div>
+      <ol class="steps">
+        <li><span>01</span><h3>Téléchargez l'APK</h3><p>Sur cette page, depuis votre téléphone ou votre tablette Android.</p></li>
+        <li><span>02</span><h3>Installez l'application</h3><p>Ouvrez le fichier téléchargé. Autorisez l'installation depuis cette source si Android le demande, puis révoquez l'autorisation après installation.</p></li>
+        <li><span>03</span><h3>Ajoutez votre abonnement</h3><p>Renseignez l'adresse, le nom d'utilisateur et le mot de passe de votre propre fournisseur IPTV.</p></li>
+      </ol>
+      <p class="notice"><strong>À savoir :</strong> ATOM TV est un lecteur indépendant. Il ne vend ni ne fournit de chaînes, de films, de séries ou d'abonnements. Utilisez uniquement des services et des contenus auxquels vous avez légalement accès. La compatibilité Android TV reste à confirmer selon les appareils.</p>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap footer-inner"><a class="brand" href="#accueil"><img src="logo.png" alt="" width="42" height="42">ATOM<span class="brand-tv"> TV</span></a><p>Un IPTV simple et raffiné pour tous.</p></div>
+    <div class="wrap legal">This product uses the TMDB API but is not endorsed or certified by TMDB.</div>
+  </footer>
+</body>
+</html>
