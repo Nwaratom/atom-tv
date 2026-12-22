@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "published": true,
+  "versionName": "1.6",
+  "versionCode": 8,
+  "applicationId": "com.atomtv.app",
+  "minSdkVersion": 26,
+  "apkUrl": "https://github.com/Nwaratom/atom-tv/releases/download/v1.6/ATOM-TV-V1.6.apk",
+  "sizeBytes": 206254856,
+  "sha256": "49279e26bf35b60c4b644dfb7ad12a524c20f15ecb4da4d8ff037953cb456968",
+  "certificateSha256": "ed48eeebf14d122a414dd2a6367664a9c21fdc637b4b61f0d155de48d88849e9",
+  "notes": "Bêta universelle V1.6 : roulette films et séries améliorée, choix par humeur, collections et sagas, aperçu rapide, verrouillage tactile, gestes, mode écoute écran éteint, interface Fold, personnalisation des sous-titres et amélioration de la détection des langues. Tests mobiles : 111/112 validés ; tests TV en cours."
+}
