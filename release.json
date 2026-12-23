@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "published": true,
-  "versionName": "1.3.1",
-  "versionCode": 5,
+  "versionName": "1.7",
+  "versionCode": 9,
   "applicationId": "com.atomtv.app",
   "minSdkVersion": 26,
-  "apkUrl": "https://github.com/Nwaratom/atom-tv/releases/download/v1.3.1/ATOM-TV-V1.3.1.apk",
-  "sizeBytes": 11653936,
-  "sha256": "4914ed0f399c0c8367c84bfcde64a989b7e2fcedbf4dec2d3b3f7344649d8ecd",
+  "apkUrl": "https://github.com/Nwaratom/atom-tv/releases/download/v1.7/ATOM-TV-V1.7.apk",
+  "sizeBytes": 206287628,
+  "sha256": "4dbd94b3af05113d4779b7ddc8896e89131a0846e7d02424c47c36f86099d034",
   "certificateSha256": "ed48eeebf14d122a414dd2a6367664a9c21fdc637b4b61f0d155de48d88849e9",
-  "notes": "Optimisation des catalogues films et séries. Mode TV amélioré : accueil réorganisé, chaînes et EPG réunis, sélection contrastée, clavier sur OK, plein écran automatique et cartes de films et séries unifiées."
+  "notes": "Version officielle universelle V1.7 : navigation TV renforcée, volet des chaînes, lecteur remanié, verrouillage discret, gestes mobiles et pourcentages, repère d’intro, tri et progression, sous-titres plus prudents et amélioration des mises à jour intégrées."
 }
