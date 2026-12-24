@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "published": true,
-  "versionName": "1.7.2",
-  "versionCode": 11,
+  "versionName": "1.8",
+  "versionCode": 12,
   "applicationId": "com.atomtv.app",
   "minSdkVersion": 26,
-  "apkUrl": "https://github.com/Nwaratom/atom-tv/releases/download/v1.7.2/ATOM-TV-V1.7.2.apk",
-  "sizeBytes": 206304012,
-  "sha256": "7cd8898edf1c0e120172cc113e9fb6de6a7f76f00d81b52d6a0e9316e2a983f4",
+  "apkUrl": "https://github.com/Nwaratom/atom-tv/releases/download/v1.8/ATOM-TV-V1.8.apk",
+  "sizeBytes": 206543340,
+  "sha256": "a144a08944359d52e884ec1877b2b9e8071f98a75e4376a5a577ff98daf43d62",
   "certificateSha256": "ed48eeebf14d122a414dd2a6367664a9c21fdc637b4b61f0d155de48d88849e9",
-  "notes": "V1.7.2 - Test des mises à jour intégrées sur Formuler."
+  "notes": "V1.8 bêta : fréquence d’affichage, informations de lecture, mémorisation audio, repères d’introduction par saison, mode léger, cache d’images, animation de démarrage, filtrage IA expérimental, import SRT, télécommande, démonstration et recommandations locales."
 }
