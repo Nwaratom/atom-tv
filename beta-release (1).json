@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "published": true,
+  "versionName": "1.7.2",
+  "versionCode": 11,
+  "applicationId": "com.atomtv.app",
+  "minSdkVersion": 26,
+  "apkUrl": "https://github.com/Nwaratom/atom-tv/releases/download/v1.7.2/ATOM-TV-V1.7.2.apk",
+  "sizeBytes": 206304012,
+  "sha256": "7cd8898edf1c0e120172cc113e9fb6de6a7f76f00d81b52d6a0e9316e2a983f4",
+  "certificateSha256": "ed48eeebf14d122a414dd2a6367664a9c21fdc637b4b61f0d155de48d88849e9",
+  "notes": "V1.7.2 de test : validation du téléchargement, de la vérification et de l’installation intégrés sur Formuler. Fonctionnalités identiques à la V1.7.1."
+}
